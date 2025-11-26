@@ -1,0 +1,45 @@
+body {
+    background-color: #111111;
+   
+}
+.founders {
+    color: white;
+    text-align: center;
+    margin: 5px;
+    font-family: 'Agency FB';
+    font-weight:bolder;
+}
+.custom-nav {
+    background-color: #a01631; 
+}
+
+.custom-nav .nav-link,
+.custom-nav .navbar-brand {
+    color: #ffffff; 
+}
+
+.custom-nav .nav-link:hover {
+    color: #fff01a; 
+}
+.btn-primary{
+    color: #ffffff;
+    background-color: #a01631; 
+    border-color: #a01631;
+}
+.btn-primary:hover{
+    color: #a01631;
+    background-color: #ffffff;
+    border-color: #ffffff;
+}
+.img-fluid{
+    width: 200px;     
+    height: 200;      
+    border-radius: 8px;
+    object-fit: cover;
+}
+.custom-nav .navbar-toggler {
+  border-color: rgba(255,255,255,0.35);
+}
+.custom-nav .navbar-toggler:focus {
+  box-shadow: 0 0 0 .25rem rgba(255,255,255,.25);
+}

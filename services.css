@@ -1,0 +1,96 @@
+body {
+    background-color: #111111;
+}
+.Maintitle {
+    color: white;
+    text-align: center;
+    font-style: italic;
+    margin: 10px;
+    font-family: 'Agency FB';
+    font-weight:bolder;
+}
+
+.custom-nav {
+    background-color: #a01631; 
+}
+.custom-nav .nav-link,
+.custom-nav .navbar-brand {
+    color: #ffffff; 
+}
+.custom-nav .nav-link:hover {
+    color: #fff01a; 
+}
+.services-bg {
+    width: 100%;
+    padding: 40px 0; 
+}
+.btn-outline-primary{
+    color: #ffffff;
+    background-color: #a01631; 
+    border-color: #a01631;
+}
+.btn-outline-primary:hover{
+    color: #a01631;
+    background-color: #ffffff;
+    border-color: #ffffff;
+}
+.card {
+  display: flex;
+  flex-direction: column;
+  min-height: 380px;  
+  overflow: hidden;
+  border-radius: 8px;
+}
+.card-img-top {
+  height: 300px;          
+  width: 100%;
+  object-fit: cover;    
+  object-position: top;  
+  display: block;
+}
+.fixed-card-img {
+  height: 220px;      
+  object-fit: cover;  
+  width: 100%;
+}
+.card.h-100 {
+  min-height: 100%;
+}
+.carousel-item img {
+  height: 550px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+.custom-caption {
+  text-align: center;
+  color: white;        
+  font-size: 2rem;     
+  font-weight: bold;
+  text-shadow: 2px 2px 4px rgba(34, 34, 34, 0.6); 
+}
+.carousel-caption h5 {
+  font-size: 2rem;       
+  font-weight: 700;         
+  color: #ffffff;           
+  text-transform: uppercase; 
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.7); 
+}
+.carousel-caption p {
+  font-size: 1.2rem;
+  color: #fff;
+  font-style: italic;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.6);
+  font-family: 'Agency FB';
+  font-weight:bolder;
+}
+.custom-nav .navbar-toggler {
+  border-color: rgba(255,255,255,0.35);
+}
+.custom-nav .navbar-toggler:focus {
+  box-shadow: 0 0 0 .25rem rgba(255,255,255,.25);
+}
+.btn-outline-success{
+    color:#a01631;
+    text-align: center;
+}
